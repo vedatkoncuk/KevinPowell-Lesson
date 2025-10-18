@@ -1,0 +1,52 @@
+.button
+{
+  background-color: 	#68778d;
+  color: #fff;
+  line-height: 1;
+  padding: 1rem 2rem;
+  border-radius: 100vw;
+  cursor: pointer;
+  border: 0;
+}
+
+.button :hover,
+.button:focus-visible
+{
+  background-color:	#2e2be9;
+}
+
+.resultSummary
+{
+  padding: 5rem;
+  border-radius: 2rem;
+  max-width: 46rem;
+  display: grid;
+}
+
+
+@media (min-width:600px)  {
+  .resultSummary{
+    grid-template-columns: 1fr 1fr;
+    border-radius: 2rem;
+    overflow: hidden;
+    box-shadow: .5rem 1rem 3rem
+    rgb(188, 188, 188);
+    margin-inline: 1rem;
+  }
+}
+
+.results{
+  color: #2e2be9;
+  text-align: center;
+  background-color: #7857ff;
+  border-radius: 25px;
+}
+
+.summary{
+  padding-left: 20px;
+}
+
+.gridFlow
+{
+  gap:1rem;
+}
